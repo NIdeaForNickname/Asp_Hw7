@@ -1,0 +1,42 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+}
+
+@model User
+
+<style>
+    th, td {
+        border: 1px solid black;
+    }
+</style>
+
+<table>
+    <thead>
+    <tr>
+        <th>Data Source</th>
+        <th>Id</th>
+        <th>Username</th>
+        <th>Email</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr>
+        <th scope="row">ViewData</th>
+        <td>@ViewData["Id_d"]</td>
+        <td>@ViewData["Username_d"]</td>
+        <td>@ViewData["Email_d"]</td>
+    </tr>
+    <tr>
+        <th scope="row">ViewBag</th>
+        <td>@ViewBag.Id</td>
+        <td>@ViewBag.Username</td>
+        <td>@ViewBag.Email</td>
+    </tr>
+    <tr>
+        <th scope="row">Model</th>
+        <td>@Model.id</td>
+        <td>@Model.username</td>
+        <td>@Model.email</td>
+    </tr>
+    </tbody>
+</table>
